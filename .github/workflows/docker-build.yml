@@ -1,12 +1,9 @@
 name: Build & Push Docker Image to ttl.sh
 
+# ⚠️ DINONAKTIFKAN - digantikan oleh docker-build-deploy.yml
+# Untuk mengaktifkan kembali, ubah 'workflow_dispatch' ke trigger yang diinginkan
 on:
-  push:
-    branches:
-      - main
-  pull_request:
-    branches:
-      - main
+  workflow_dispatch: # hanya jalan kalau di-trigger manual dari GitHub UI
 
 jobs:
   build-and-push:
